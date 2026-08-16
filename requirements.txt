@@ -1,0 +1,2 @@
+# USBTMC/VISA client support. The raw TCP client uses Python's standard library.
+PyVISA>=1.14,<2

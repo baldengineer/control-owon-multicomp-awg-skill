@@ -39,13 +39,43 @@ readback.
 
 ## Requirements
 
-For the workflows described in the skill, an agent may need:
+For the workflows described in the skill, you need:
 
-- Python with PyVISA and a working VISA backend for USBTMC;
+- Python 3 with the dependencies in [`requirements.txt`](requirements.txt);
+- a working VISA backend for USBTMC (the tested setup uses the system
+  `C:\Windows\system32\visa32.dll`);
 - network access to the instrument for raw TCP SCPI; and
 - an oscilloscope connection for independent waveform verification.
 
-The skill does not include instrument drivers, a VISA runtime, or hardware access.
+PyVISA is the Python package used by the USBTMC workflow. The VISA runtime/driver
+is installed separately; `pip install -r requirements.txt` does not install one.
+
+## Set up a virtual environment
+
+From the repository root, create and activate a local virtual environment, then
+install the dependencies:
+
+### Windows PowerShell
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### macOS or Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+When the environment is active, run the tools from the repository root. Leave
+the environment with `deactivate` when finished. The `.venv` directory is
+ignored by Git.
 
 ## License
 
