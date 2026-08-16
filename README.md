@@ -1,4 +1,4 @@
-# Control OWON XDG3000-Series AWGs
+# Control OWON XDG3000-Series and Multicomp Pro MP750290 AWGs
 
 An agent skill for safely controlling an OWON XDG3000-series arbitrary waveform
 generator and the re-badged Multicomp Pro MP750290 over SCPI.
